@@ -9,5 +9,9 @@ while True:
     if adivina == numero:
         print("Has adivinado el numero!")
         break
+    elif adivina < numero:
+        print("El numero que debes adivinar es mayor")
+    elif adivina > numero:
+        print("El numero que debes adivinar es menor")
     else:
         print("No lo has adivinado, el numero era", numero)
